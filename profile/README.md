@@ -138,3 +138,16 @@ Through data, analytics, automation, and operational intelligence, we create pla
 This organization hosts the public and private repositories that make up the TopSnipe Intelligence Platform and supporting systems.
 
 For questions related to architecture, security, or collaboration, open an issue in the relevant repository or contact the organization owners.
+
+---
+
+## Connect
+
+- Website: [topsnipehq.com](https://topsnipehq.com)
+- X: [@topsnipehq](https://x.com/topsnipehq)
+- YouTube: [@topsnipehq](https://youtube.com/@topsnipehq)
+- Instagram: [@topsnipehq](https://instagram.com/topsnipehq)
+- Facebook: [TopSnipeHQ](https://facebook.com/topsnipehq)
+- TikTok: [@topsnipehq](https://tiktok.com/@topsnipehq)
+- Discord: [TopSnipeHQ](https://discord.gg/QJvhPtS3c)
+- Media: [@topsnipemediagroup](https://youtube.com/@topsnipemediagroup)
