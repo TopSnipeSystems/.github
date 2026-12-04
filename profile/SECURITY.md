@@ -15,7 +15,7 @@ If you believe you have discovered a security vulnerability in any TopSnipe Syst
 
 **Instead, contact our security team directly:**
 
-**security@topsnipesystems.com**
+**security@topsnipehq.com**
 
 Please include:
 - A clear description of the issue
