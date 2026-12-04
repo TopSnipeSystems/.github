@@ -41,11 +41,11 @@ If you witness or experience behavior that violates this Code of Conduct:
 
 Contact us directly at:
 
-**conduct@topsnipesystems.com**
+**conduct@topsnipehq.com**
 
 For security-related concerns, follow the responsible disclosure process in `SECURITY.md` and contact:
 
-**security@topsnipesystems.com**
+**security@topsnipehq.com**
 
 All reports are handled confidentially and reviewed promptly.
 
