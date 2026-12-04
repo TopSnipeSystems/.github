@@ -58,6 +58,6 @@ The following are not considered vulnerabilities under this policy:
 
 ## Contact
 
-- **Security matters:** security@topsnipesystems.com  
-- **General inquiries:** info@topsnipesystems.com  
-- **Code of Conduct concerns:** conduct@topsnipesystems.com
+- **Security matters:** security@topsnipehq.com  
+- **General inquiries:** info@topsnipehq.com  
+- **Code of Conduct concerns:** conduct@topsnipehq.com
