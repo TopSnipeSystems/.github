@@ -54,7 +54,8 @@ External use requires written approval.
 
 ## Contact
 
-- **General inquiries:** info@topsnipesystems.com  
-- **Partnership inquiries:** partners@topsnipesystems.com  
-- **Security disclosures:** security@topsnipesystems.com  
-- **Code of Conduct concerns:** conduct@topsnipesystems.com
+- **General inquiries:** info@topsnipehq.com  
+- **Partnership inquiries:** partners@topsnipehq.com  
+- **Security disclosures:** security@topsnipehq.com  
+- **Code of Conduct concerns:** conduct@topsnipehq.com  
+- **TopSnipe Systems / platform:** systems@topsnipehq.com
