@@ -10,7 +10,7 @@ Because our platforms operate in sensitive and regulated environments, support c
 
 For general questions about TopSnipe Systems, partnerships, or platform capabilities:
 
-**info@topsnipesystems.com**
+**info@topsnipehq.com**
 
 ## Partnership & Pilot Programs
 
@@ -25,7 +25,7 @@ TopSnipe Systems collaborates with organizations across the domains we serve, in
 
 To discuss pilots, integrations, or regional data initiatives:
 
-**partners@topsnipesystems.com**
+**partners@topsnipehq.com**
 
 ## Technical Support (Authorized Users)
 
@@ -37,7 +37,7 @@ If you are an approved client, collaborator, or internal engineer:
 
 For non-urgent technical questions:
 
-**support@topsnipesystems.com**
+**support@topsnipehq.com**
 
 ## Security Issues
 
@@ -48,7 +48,7 @@ If you believe you have found a security vulnerability:
 
 Follow our responsible disclosure process and contact:
 
-**security@topsnipesystems.com**
+**security@topsnipehq.com**
 
 See `SECURITY.md` for full details.
 
@@ -56,7 +56,7 @@ See `SECURITY.md` for full details.
 
 For concerns related to conduct within this organization:
 
-**conduct@topsnipesystems.com**
+**conduct@topsnipehq.com**
 
 See `CODE_OF_CONDUCT.md` for full details.
 
@@ -73,5 +73,11 @@ Each repository includes its own README and module-specific notes.
 ## Mission
 
 TopSnipe Systems exists to build intelligent systems that help organizations, communities, and enterprises make better decisions.
+
+## Other Contacts
+
+- **TopSnipe Systems / platform:** systems@topsnipehq.com  
+- **Media / HoleSnipe:** media@topsnipehq.com  
+- **Direct brand contact:** topsnipe@topsnipehq.com
 
 Through data, analytics, automation, and operational intelligence, we create platforms that generate insight, strengthen execution, and support long-term value creation.
