@@ -1,63 +1,103 @@
 # Security Policy
 
-TopSnipe Systems is committed to protecting the security, privacy, and integrity of the organizations and communities we serve.
+Top Snipe Systems is committed to protecting the security, confidentiality, integrity, and availability of the systems, data, and intellectual property entrusted to our organization.
 
-Our platforms support mission-critical operations across government, nonprofit, public health, environmental, research, and related sectors. For this reason, we follow strict security and responsible disclosure practices.
+Our software supports business operations, financial planning initiatives, media operations, analytics, automation, and future platform development. As a result, we maintain security-focused development practices and responsible disclosure procedures.
 
 ## Reporting a Vulnerability
 
-If you believe you have discovered a security vulnerability in any TopSnipe Systems repository, service, or component:
+If you believe you have identified a security vulnerability in any Top Snipe Systems repository, service, application, or supporting infrastructure:
 
-**Do not:**
+### Do Not
+
 - Open a public GitHub issue
 - Discuss the vulnerability publicly
-- Share details with anyone outside a responsible disclosure process
+- Share vulnerability details outside a responsible disclosure process
+- Attempt unauthorized access beyond what is necessary to validate the issue
 
-**Instead, contact our security team directly:**
+### Instead
+
+Contact our security team directly:
 
 **security@topsnipehq.com**
 
-Please include:
-- A clear description of the issue
-- Steps to reproduce (if applicable)
-- Any relevant logs, screenshots, or proof-of-concept details
-- Your contact information for follow-up
+Please provide:
 
-We will acknowledge receipt and begin investigation promptly.
+- A clear description of the issue
+- Affected repository, application, or component
+- Steps to reproduce the issue (if applicable)
+- Relevant screenshots, logs, or proof-of-concept information
+- Contact information for follow-up communication
+
+We will acknowledge receipt and begin investigation as quickly as practical.
 
 ## Responsible Disclosure
 
-TopSnipe Systems follows industry-standard responsible disclosure practices:
+Top Snipe Systems follows responsible disclosure practices based on industry-standard security principles.
 
-- We investigate all reports thoroughly
-- We work with reporters to validate findings
-- We remediate confirmed issues as quickly as possible
-- We provide updates throughout the process
-- We credit researchers when appropriate and permitted
-- We do not pursue legal action against good-faith security researchers who follow this policy
+We will:
+
+- Review all legitimate vulnerability reports
+- Validate reported findings
+- Prioritize remediation based on severity and risk
+- Communicate status updates when appropriate
+- Recognize good-faith researchers when permitted and mutually agreed upon
+
+We will not pursue legal action against security researchers acting in good faith and following this policy.
 
 ## Scope
 
 This policy applies to:
 
-- All repositories under the TopSnipeSystems GitHub organization
-- All platform components, including the Kernel, Systems, Ops, and Shared layers
-- Any public-facing services or endpoints operated by TopSnipe Systems
+- All repositories within the TopSnipeSystems GitHub organization
+- Financial Planning Intelligence Platform projects
+- TSMG ERP projects
+- Shared libraries and supporting infrastructure
+- Public-facing websites and applications operated by Top Snipe Systems
+- APIs, integrations, and services maintained by Top Snipe Systems
 
-Internal systems not exposed publicly are out of scope unless explicitly authorized.
+### Research & Development Projects
+
+The following archived initiatives remain covered by this policy when publicly accessible:
+
+- GovERP
+- npERP
+- OpenJax
 
 ## Out of Scope
 
-The following are not considered vulnerabilities under this policy:
+The following are generally considered out of scope:
 
 - Social engineering attempts
-- Physical security issues
+- Physical security testing
 - Denial-of-service attacks
-- Automated scanning without context or impact
-- Issues requiring privileged access to exploit
+- Spam submissions
+- Automated scanner output without demonstrable impact
+- Vulnerabilities requiring privileged access already granted by the organization
+- Findings in unsupported third-party systems not operated by Top Snipe Systems
+
+## Security Principles
+
+Top Snipe Systems incorporates security into system design, development, and operations.
+
+Key principles include:
+
+- Least-privilege access
+- Secure-by-default development
+- Defense-in-depth
+- Auditability and accountability
+- Data governance by design
+- Risk-based security controls
+- Continuous improvement
+
+Security is considered a foundational requirement, not an optional feature.
 
 ## Contact
 
-- **Security matters:** security@topsnipehq.com  
+- **Security reports:** security@topsnipehq.com  
 - **General inquiries:** info@topsnipehq.com  
-- **Code of Conduct concerns:** conduct@topsnipehq.com
+- **Technology & platform questions:** systems@topsnipehq.com  
+- **Partnerships:** partners@topsnipehq.com  
+- **Code of Conduct concerns:** conduct@topsnipehq.com  
+
+For all potential vulnerabilities, please contact **security@topsnipehq.com** directly rather than opening a public issue or discussion.
