@@ -1,61 +1,91 @@
-# Contributing to TopSnipe Systems
+# Contributing to Top Snipe Systems
 
-Thank you for your interest in the TopSnipe Intelligence Platform.
+Thank you for your interest in Top Snipe Systems.
 
-At this time, contributions to this organization’s repositories are **not open to the public**.
+Top Snipe Systems serves as the technology and intellectual property division of the Top Snipe organization. Our primary focus is the development of proprietary software, operational systems, automation tools, and intelligence platforms that support:
 
-TopSnipe Systems operates in mission-critical environments across government, nonprofit, public health, environmental, research, and related sectors. For this reason, all development, review, and deployment processes follow strict security, compliance, and governance standards.
+- Financial planning and fiduciary services
+- Business operations and analytics
+- Top Snipe Media Group (TSMG)
+- Future strategic ventures owned by Top Snipe Holdings
+
+At this time, contributions to TopSnipe Systems repositories are **not open to the public**.
+
+All source code, documentation, specifications, and related assets are maintained privately and are developed under internal governance, security, and intellectual property controls.
+
+## Current Development Priorities
+
+TopSnipe Systems is currently focused on:
+
+### Financial Planning Intelligence Platform
+Development of proprietary software, workflows, analytics, and operational tools intended to support future fiduciary and financial planning operations.
+
+### TSMG ERP
+Development of internal systems and management tools for Top Snipe Media Group, including:
+
+- Content management
+- Sponsorship tracking
+- Revenue management
+- Merchandise operations
+- Publishing workflows
+- Operational analytics
+- Business intelligence reporting
+
+### Research & Development Archive
+The following projects remain under evaluation and archived research status:
+
+- GovERP
+- npERP
+- OpenJax
+
+These initiatives are preserved for future exploration and may be revisited as organizational priorities evolve.
 
 ## Security & Responsible Disclosure
 
-If you believe you have found a security vulnerability:
+If you believe you have discovered a security vulnerability:
 
 - Do **not** open a public issue
 - Do **not** disclose the vulnerability publicly
+- Do **not** attempt unauthorized testing against production systems
 
-Contact our security team directly at:
+Please report security concerns directly to:
 
-**security@topsnipesystems.com**
+**security@topsnipehq.com**
 
-We review all reports promptly and follow responsible disclosure practices. See `SECURITY.md` for additional details.
+We review all legitimate reports and follow responsible disclosure practices. Additional guidance is available in `SECURITY.md`.
 
 ## Partnership & Collaboration
 
-TopSnipe Systems collaborates with organizations across the domains we serve, including:
+Top Snipe Systems periodically collaborates with approved consultants, contractors, technology partners, and subject matter experts.
 
-- Municipal governments
-- Nonprofit organizations
-- Foundations
-- Public health agencies
-- Environmental and resilience organizations
-- Universities and research institutions
+Organizations interested in discussing collaboration opportunities may contact:
 
-If you represent an organization interested in partnership, data integration, or pilot programs, please contact:
-
-**partners@topsnipesystems.com**
+**partners@topsnipehq.com**
 
 ## Internal Contributors
 
-If you are an internal engineer, contractor, or approved collaborator:
+If you are an approved contributor, contractor, or collaborator:
 
-- Follow the engineering standards in `shared-docs/`
-- Use the templates in `shared-templates/`
-- Follow schema conventions in `shared-schema-library/`
-- Commit messages must follow the internal commit standard
-- All code must pass security and compliance checks before merging
+- Follow all internal engineering standards
+- Follow repository-specific development procedures
+- Follow established security review requirements
+- Follow documentation and version-control standards
+- Complete all required testing before code submission
 
-Access to internal documentation and tooling is provided through the TopSnipe Systems developer portal.
+All code is subject to review before acceptance into production repositories.
 
-## Licensing
+## Intellectual Property
 
-All code, schemas, documentation, and platform assets are owned by TopSnipe Systems under the Business Revocable Trust.
+All source code, documentation, specifications, designs, workflows, trademarks, branding assets, and related intellectual property are owned by Top Snipe Holdings and its affiliated operating entities.
 
-External use requires written approval.
+No rights are granted for reuse, redistribution, derivative works, or commercial use without written authorization.
 
 ## Contact
 
 - **General inquiries:** info@topsnipehq.com  
-- **Partnership inquiries:** partners@topsnipehq.com  
+- **Partnerships & collaboration:** partners@topsnipehq.com  
 - **Security disclosures:** security@topsnipehq.com  
 - **Code of Conduct concerns:** conduct@topsnipehq.com  
-- **TopSnipe Systems / platform:** systems@topsnipehq.com
+- **Systems & technology:** systems@topsnipehq.com  
+- **Media & content operations:** media@topsnipehq.com  
+- **Careers:** careers@topsnipehq.com
