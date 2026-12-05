@@ -1,153 +1,192 @@
-# TopSnipe Systems
+# Top Snipe Systems
 
-**Technology & Intellectual Property Division of the TopSnipe Ecosystem**
+**Technology & Intellectual Property Division of Top Snipe Holdings**
 
-We build secure, modular, and intelligence-driven platforms that transform data into actionable insight across public, nonprofit, media, business, research, and investment domains.
+Top Snipe Systems develops proprietary software, business intelligence tools, operational platforms, and automation systems that support the long-term growth of the Top Snipe ecosystem.
 
-Our systems improve decision-making, strengthen operational effectiveness, and support long-term value creation through analytics, automation, and interoperable technology.
+Our mission is to create technology that improves decision-making, increases operational efficiency, and builds durable intellectual property across our businesses and future ventures.
 
 ---
 
 ## What We Build
 
-TopSnipe Systems develops the **TopSnipe Intelligence Platform** — a unified ecosystem of data, analytics, operational intelligence, and business systems.
+Top Snipe Systems serves as the software and innovation division of Top Snipe Holdings.
 
-The platform supports:
+Our current development efforts focus on two strategic initiatives:
 
-- Data engineering and governance
-- Business intelligence and analytics
-- AI-assisted insights and automation
-- Operational and workflow management
-- Cross-domain interoperability
-- Modular ERP and operational platforms
-- Research and decision-support systems
+### Financial Planning Intelligence Platform
 
-**Core principle**  
-Transform information into intelligence, and intelligence into action.
+A proprietary platform designed to support future fiduciary and financial planning operations through:
+
+- Client intelligence and data management
+- Financial planning workflows
+- Research and analytical tools
+- Business process automation
+- Operational reporting and performance monitoring
+- AI-assisted decision-support systems
+- Knowledge management and documentation
+
+### TSMG ERP
+
+An internal enterprise platform for Top Snipe Media Group (TSMG).
+
+The system is intended to support:
+
+- Content production workflows
+- Interview management
+- Publishing operations
+- Sponsorship management
+- Merchandise operations
+- Revenue tracking
+- Audience analytics
+- Business intelligence reporting
+
+---
+
+## Guiding Principle
+
+**Transform information into intelligence. Transform intelligence into action.**
+
+Technology should not simply collect data. Technology should improve decisions, streamline execution, and create measurable value.
 
 ---
 
 ## Platform Architecture
 
-The TopSnipe Intelligence Platform is organized into four layers.
+Top Snipe Systems follows a modular architecture designed to support multiple businesses and future ventures.
 
-### 1. Kernel — Core Engines
+### Kernel — Core Services
 
-The foundation of every platform and application.
+Foundational capabilities shared across all systems:
 
 - Identity and access management
-- Data ingestion and governance
-- Intelligence and analytics services
-- AI and automation workflows
-- Forecasting and anomaly detection
-- Security and audit controls
+- Data architecture and governance
+- Analytics and reporting services
+- Automation engines
+- AI-assisted workflows
+- Audit logging
+- Security controls
 
-### 2. Systems — Domain Platforms
+### Applications — Business Platforms
 
-Specialized applications and operational platforms built on top of the Kernel.
+Operational software tailored to specific organizations and workflows.
 
-- Government Operations
-- Nonprofit Operations
-- Research Analytics
-- Media Operations
-- Wealth Operations
-- Community Intelligence
-- Future enterprise platforms
+**Current Platforms:**
+- Financial Planning Intelligence Platform
+- TSMG ERP
 
-### 3. Ops — Enterprise Operations
+**Future Platforms:**
+- Additional internal operating systems
+- Commercial software initiatives
+- Specialized business applications
 
-Operational systems that support governance, compliance, administration, and strategic decision-making across the ecosystem.
+### Operations — Governance & Management
 
-- Portfolio oversight
-- Governance and compliance
-- Risk management
+Systems supporting organizational oversight and decision-making:
+
 - Strategic planning
-- Enterprise reporting
+- Governance
+- Risk management
+- Compliance monitoring
+- Performance analytics
+- Portfolio management
 
-### 4. Shared — Reusable Components
+### Shared Components
 
-Reusable assets leveraged across all systems.
+Reusable resources leveraged across all projects:
 
+- Design systems
 - UI components
-- Design standards
-- Documentation
+- Documentation standards
 - Templates
-- Data schemas
 - Shared libraries
+- Data schemas
+- Development frameworks
 
 ---
 
-## Who We Serve
+## Research & Development Portfolio
 
-TopSnipe Systems develops solutions for organizations and initiatives operating across:
+Several projects remain in research and archival status for potential future development.
 
-- Government
-- Nonprofits
-- Foundations
-- Research institutions
-- Media and communications
-- Civic organizations
-- Public health
-- Environmental programs
-- Business operations
-- Investment and wealth platforms
+### Archived Initiatives
 
-The objective is not simply to collect data, but to create meaningful intelligence that supports better decisions.
+- GovERP
+- npERP
+- OpenJax
+
+These projects represent long-term concepts and architectural research that may be revisited as organizational priorities evolve.
 
 ---
 
 ## Security & Governance
 
-Security is foundational to every system we build.
+Security is a foundational design requirement for every system we build.
 
-- Zero-trust architecture
+Core principles include:
+
 - Least-privilege access
+- Secure-by-default development
 - Full auditability
 - Data governance by design
-- Secure-by-default development
-- Standards-based interoperability
+- Role-based permissions
+- Zero-trust architecture where practical
 
-Security is not an add-on. It is part of the platform’s core architecture.
+Security is not added later. It is designed into every system from the beginning.
 
 ---
 
 ## Documentation
 
-Each repository includes:
+Repositories may include:
 
-- Project documentation
-- Architecture notes
+- Architecture documentation
 - Technical specifications
-- API references
+- Research notes
 - Development standards
+- Product roadmaps
+- Operational procedures
 
-Shared documentation and platform standards are maintained across the ecosystem.
+Shared standards are maintained across the Top Snipe ecosystem.
 
 ---
 
 ## Mission
 
-TopSnipe Systems exists to build intelligent systems that help organizations, communities, and enterprises make better decisions.
+Top Snipe Systems exists to build technology, automation, and intellectual property that create long-term strategic value.
 
-Through data, analytics, automation, and operational intelligence, we create platforms that generate insight, strengthen execution, and support long-term value creation across the TopSnipe ecosystem.
+By combining data, analytics, automation, and operational intelligence, we develop systems that strengthen execution, support growth, and enable better decision-making throughout the Top Snipe ecosystem.
 
 ---
 
 ## Organization
 
-This organization hosts the public and private repositories that make up the TopSnipe Intelligence Platform and supporting systems.
+This organization hosts the public and private repositories that support Top Snipe Systems and affiliated Top Snipe initiatives.
 
-For questions related to architecture, security, or collaboration, open an issue in the relevant repository or contact the organization owners.
+Active focus areas include:
+
+- Financial technology
+- Business intelligence
+- Media operations
+- Automation
+- Internal business systems
+- Research and development
+
+**Contact**
+
+- Partnership inquiries: **partners@topsnipehq.com**
+- Technology inquiries: **systems@topsnipehq.com**
+- Security concerns: **security@topsnipehq.com**
 
 ---
 
 ## Connect
 
-- Website: [topsnipehq.com](https://topsnipehq.com)
-- X: [@topsnipehq](https://x.com/topsnipehq)
-- YouTube: [@topsnipehq](https://youtube.com/@topsnipehq)
-- Instagram: [@topsnipehq](https://instagram.com/topsnipehq)
-- Facebook: [TopSnipeHQ](https://facebook.com/topsnipehq)
-- TikTok: [@topsnipehq](https://tiktok.com/@topsnipehq)
-- Discord: [TopSnipeHQ](https://discord.gg/QJvhPtS3c)
-- Media: [@topsnipemediagroup](https://youtube.com/@topsnipemediagroup)
+- **Website:** [topsnipehq.com](https://topsnipehq.com)
+- **X:** [@topsnipehq](https://x.com/topsnipehq)
+- **YouTube:** [@topsnipehq](https://youtube.com/@topsnipehq)
+- **Instagram:** [@topsnipehq](https://instagram.com/topsnipehq)
+- **Facebook:** [TopSnipeHQ](https://facebook.com/topsnipehq)
+- **TikTok:** [@topsnipehq](https://tiktok.com/@topsnipehq)
+- **Discord:** [TopSnipeHQ](https://discord.gg/QJvhPtS3c)
+- **Top Snipe Media Group:** [@topsnipemediagroup](https://youtube.com/@topsnipemediagroup)
