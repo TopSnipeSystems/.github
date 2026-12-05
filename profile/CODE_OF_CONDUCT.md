@@ -1,67 +1,84 @@
-# TopSnipe Systems — Code of Conduct
 
-TopSnipe Systems builds secure, modular, intelligence-driven platforms that transform data into actionable insight across government, nonprofit, civic, health, environmental, research, and related domains.
+# Top Snipe Systems — Code of Conduct
 
-We expect all interactions within this GitHub organization to reflect the professionalism, integrity, security, and mission-focused values of our work.
+Top Snipe Systems develops secure, intelligence-driven software, automation, and operational platforms that support the businesses, intellectual property, and strategic initiatives of the Top Snipe organization.
+
+Our work includes technologies supporting:
+
+- Financial planning and fiduciary operations
+- Business intelligence and analytics
+- Media production and content operations
+- Internal business systems and automation
+- Future research and development initiatives
+
+We expect all interactions within this GitHub organization to reflect professionalism, integrity, accountability, security, and respect.
 
 This Code of Conduct applies to:
 
-- All public and private repositories under the TopSnipeSystems organization
-- All issues, discussions, pull requests, and documentation
-- All contributors, partners, collaborators, and internal team members
+- All public and private repositories within the TopSnipeSystems organization
+- Issues, discussions, pull requests, documentation, and project planning
+- Employees, contractors, collaborators, advisors, partners, and approved contributors
 
 ## Our Standards
 
 We strive to maintain an environment that is:
 
-- **Respectful** — Treat all individuals with professionalism and courtesy
-- **Inclusive** — Support diverse backgrounds, perspectives, and experiences
-- **Constructive** — Provide helpful, actionable feedback
-- **Mission-aligned** — Prioritize community impact, security, integrity, and long-term value creation
-- **Collaborative** — Work together to strengthen operational effectiveness and better decision-making
+- **Respectful** — Treat all individuals with professionalism, courtesy, and mutual respect
+- **Inclusive** — Encourage diverse viewpoints, experiences, and constructive discussion
+- **Constructive** — Provide helpful feedback focused on improving solutions, processes, and outcomes
+- **Accountable** — Take responsibility for actions, decisions, and the quality of work produced
+- **Secure** — Protect intellectual property, sensitive information, and system integrity
+- **Mission-Aligned** — Support the long-term vision, strategic objectives, and values of Top Snipe Holdings and its affiliated organizations
+- **Collaborative** — Work together to strengthen systems, improve decision-making, and create sustainable value
 
 ## Unacceptable Behavior
 
-The following behaviors are not tolerated:
+The following behaviors are not permitted:
 
-- Harassment, discrimination, or abusive language
-- Sharing sensitive or confidential information
-- Posting security vulnerabilities publicly
-- Disruptive or intentionally unproductive behavior
-- Misrepresentation of identity or affiliation
-- Attempts to access restricted systems or data
+- Harassment, discrimination, bullying, or abusive conduct
+- Personal attacks, intimidation, or threats
+- Sharing confidential, proprietary, or restricted information without authorization
+- Public disclosure of security vulnerabilities
+- Knowingly introducing malicious code or harmful software
+- Misrepresentation of identity, credentials, affiliations, or authority
+- Unauthorized access attempts against systems, repositories, infrastructure, or data
+- Disruptive or intentionally unproductive behavior that impedes collaboration
 
-Because TopSnipe Systems operates in sensitive sectors, any misuse of platform resources or data will result in immediate removal and may trigger further action.
+Because Top Snipe Systems maintains proprietary technologies and intellectual property, violations involving security, confidentiality, or unauthorized access will be addressed immediately.
 
 ## Reporting Concerns
 
 If you witness or experience behavior that violates this Code of Conduct:
 
-- Do not open a public issue
+- Do **not** open a public issue
 
-Contact us directly at:
+Contact:
 
 **conduct@topsnipehq.com**
 
-For security-related concerns, follow the responsible disclosure process in `SECURITY.md` and contact:
+For security-related concerns, follow the responsible disclosure process outlined in `SECURITY.md` and contact:
 
 **security@topsnipehq.com**
 
-All reports are handled confidentially and reviewed promptly.
+All reports will be handled confidentially and reviewed in a timely manner.
 
 ## Enforcement
 
 Violations of this Code of Conduct may result in:
 
-- Warnings
-- Temporary or permanent removal from repositories
-- Revocation of access to private systems
-- Termination of partnership or collaboration agreements
+- Informal guidance or warnings
+- Temporary suspension of repository access
+- Permanent removal from repositories or projects
+- Revocation of contributor privileges
+- Termination of contractor, partner, or collaborator relationships
+- Additional actions deemed necessary to protect organizational assets and operations
 
-TopSnipe Systems reserves the right to enforce this policy at its discretion to protect the integrity of the platform and the communities it serves.
+Top Snipe Systems reserves the right to enforce this policy at its discretion to protect the integrity of its systems, intellectual property, contributors, and affiliated organizations.
 
 ## Our Commitment
 
-TopSnipe Systems exists to build intelligent systems that help organizations, communities, and enterprises make better decisions.
+Top Snipe Systems exists to develop technology, systems, and intellectual property that create long-term value across the Top Snipe ecosystem.
 
-We expect all interactions within this organization to reflect that mission — transforming information into intelligence, and intelligence into action, with security and professionalism at the core.
+We are committed to building secure, reliable, and well-governed platforms while fostering an environment grounded in professionalism, accountability, respect, and continuous improvement.
+
+The quality of our systems reflects the quality of our conduct. Every contributor shares responsibility for maintaining that standard.
