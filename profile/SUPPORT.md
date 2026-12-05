@@ -1,83 +1,156 @@
 # Support & Contact
 
-Thank you for your interest in the TopSnipe Intelligence Platform.
+Thank you for your interest in Top Snipe Systems and the broader Top Snipe ecosystem.
 
-TopSnipe Systems builds secure, modular, intelligence-driven platforms that transform data into actionable insight across government, nonprofit, civic, health, environmental, research, and related domains.
+Top Snipe Systems serves as the technology and intellectual property division of Top Snipe Holdings, supporting software development, business intelligence, automation, media operations, and future financial planning initiatives.
 
-Because our platforms operate in sensitive and regulated environments, support channels are structured to ensure security, privacy, and compliance.
+This document provides primary contact channels for inquiries, support, collaboration, and responsible disclosure.
+
+---
 
 ## General Inquiries
 
-For general questions about TopSnipe Systems, partnerships, or platform capabilities:
+For general questions regarding Top Snipe Holdings, Top Snipe Systems, Top Snipe Media Group, or other affiliated initiatives:
 
 **info@topsnipehq.com**
 
-## Partnership & Pilot Programs
+---
 
-TopSnipe Systems collaborates with organizations across the domains we serve, including:
+## Partnerships & Collaboration
 
-- Municipal governments
-- Nonprofit organizations
-- Foundations
-- Public health agencies
-- Environmental and resilience organizations
-- Universities and research institutions
+We welcome discussions regarding:
 
-To discuss pilots, integrations, or regional data initiatives:
+- Strategic partnerships
+- Sponsorship opportunities
+- Media collaborations
+- Technology integrations
+- Business development opportunities
+- Future pilot programs
 
 **partners@topsnipehq.com**
 
-## Technical Support (Authorized Users)
+---
 
-If you are an approved client, collaborator, or internal engineer:
+## Technical Support
 
-- Refer to your onboarding documentation
-- Use the secure support channels provided during implementation
-- Follow internal escalation procedures for operational issues
-
-For non-urgent technical questions:
+For questions related to systems, applications, automation, repositories, or technology initiatives:
 
 **support@topsnipehq.com**
 
+For architecture, software development, platform design, or technology strategy:
+
+**systems@topsnipehq.com**
+
+---
+
+## Media & Content
+
+For inquiries regarding:
+
+- Top Snipe Media Group
+- Hole Snipe Media
+- Interview opportunities
+- Podcast appearances
+- Content partnerships
+- Sponsorship discussions
+
+**media@topsnipehq.com**
+
+---
+
 ## Security Issues
 
-If you believe you have found a security vulnerability:
+If you believe you have identified a security vulnerability:
 
-- Do **not** open a public issue
-- Do **not** disclose the vulnerability publicly
+### Do Not
 
-Follow our responsible disclosure process and contact:
+- Open a public issue
+- Disclose the vulnerability publicly
+- Share security-sensitive information outside the responsible disclosure process
+
+### Instead
+
+Contact:
 
 **security@topsnipehq.com**
 
-See `SECURITY.md` for full details.
+Please review `SECURITY.md` for additional details.
 
-## Code of Conduct
+---
 
-For concerns related to conduct within this organization:
+## Code of Conduct Concerns
+
+For concerns related to behavior, collaboration, or violations of organizational policies:
 
 **conduct@topsnipehq.com**
 
-See `CODE_OF_CONDUCT.md` for full details.
+Please review `CODE_OF_CONDUCT.md` for additional details.
+
+---
+
+## Privacy, Compliance & Legal
+
+For matters related to privacy requests, data handling inquiries, compliance questions, or legal correspondence:
+
+- **Privacy:** privacy@topsnipehq.com  
+- **Compliance:** compliance@topsnipehq.com  
+- **Legal:** legal@topsnipehq.com  
+
+---
+
+## Billing & Administrative Matters
+
+For future billing, invoicing, vendor management, or administrative inquiries:
+
+**billing@topsnipehq.com**
+
+---
+
+## Careers
+
+For employment inquiries, contractor opportunities, or future openings:
+
+**careers@topsnipehq.com**
+
+---
 
 ## Documentation
 
-Platform-wide documentation is maintained in:
+Documentation may be maintained within individual repositories and supporting project documentation.
 
-- `shared-docs/` — standards, architecture, and governance
-- `shared-schema-library/` — canonical schemas
-- `shared-templates/` — scaffolding and boilerplate
+Materials may include:
 
-Each repository includes its own README and module-specific notes.
+- Product documentation
+- Architecture notes
+- Development standards
+- Technical specifications
+- Research notes
+- Operational procedures
+
+Repository-specific documentation should always be considered the authoritative source for that project.
+
+---
 
 ## Mission
 
-TopSnipe Systems exists to build intelligent systems that help organizations, communities, and enterprises make better decisions.
+Top Snipe Systems develops technology, automation, and intellectual property that support long-term value creation across the Top Snipe ecosystem.
 
-## Other Contacts
+Our goal is to transform information into intelligence and intelligence into action through secure, well-governed, and practical technology solutions.
 
-- **TopSnipe Systems / platform:** systems@topsnipehq.com  
-- **Media / HoleSnipe:** media@topsnipehq.com  
-- **Direct brand contact:** topsnipe@topsnipehq.com
+---
 
-Through data, analytics, automation, and operational intelligence, we create platforms that generate insight, strengthen execution, and support long-term value creation.
+## Direct Contacts
+
+- **Top Snipe HQ:** topsnipe@topsnipehq.com  
+- **General information:** info@topsnipehq.com  
+- **Technology & systems:** systems@topsnipehq.com  
+- **Support services:** support@topsnipehq.com  
+- **Partnerships:** partners@topsnipehq.com  
+- **Media & content:** media@topsnipehq.com  
+- **Security:** security@topsnipehq.com  
+- **Conduct & governance:** conduct@topsnipehq.com  
+- **Privacy:** privacy@topsnipehq.com  
+- **Compliance:** compliance@topsnipehq.com  
+- **Legal:** legal@topsnipehq.com  
+- **Billing:** billing@topsnipehq.com  
+- **Careers:** careers@topsnipehq.com
