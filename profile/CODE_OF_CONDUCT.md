@@ -1,7 +1,7 @@
 
-# Top Snipe Systems — Code of Conduct
+# TopSnipe Systems — Code of Conduct
 
-Top Snipe Systems develops secure, intelligence-driven software, automation, and operational platforms that support the businesses, intellectual property, and strategic initiatives of the Top Snipe organization.
+TopSnipe Systems develops secure, intelligence-driven software, automation, and operational platforms that support the businesses, intellectual property, and strategic initiatives of the TopSnipe organization.
 
 Our work includes technologies supporting:
 
@@ -28,7 +28,7 @@ We strive to maintain an environment that is:
 - **Constructive** — Provide helpful feedback focused on improving solutions, processes, and outcomes
 - **Accountable** — Take responsibility for actions, decisions, and the quality of work produced
 - **Secure** — Protect intellectual property, sensitive information, and system integrity
-- **Mission-Aligned** — Support the long-term vision, strategic objectives, and values of Top Snipe Holdings and its affiliated organizations
+- **Mission-Aligned** — Support the long-term vision, strategic objectives, and values of TopSnipe Holdings and its affiliated organizations
 - **Collaborative** — Work together to strengthen systems, improve decision-making, and create sustainable value
 
 ## Unacceptable Behavior
@@ -44,7 +44,7 @@ The following behaviors are not permitted:
 - Unauthorized access attempts against systems, repositories, infrastructure, or data
 - Disruptive or intentionally unproductive behavior that impedes collaboration
 
-Because Top Snipe Systems maintains proprietary technologies and intellectual property, violations involving security, confidentiality, or unauthorized access will be addressed immediately.
+Because TopSnipe Systems maintains proprietary technologies and intellectual property, violations involving security, confidentiality, or unauthorized access will be addressed immediately.
 
 ## Reporting Concerns
 
@@ -73,11 +73,11 @@ Violations of this Code of Conduct may result in:
 - Termination of contractor, partner, or collaborator relationships
 - Additional actions deemed necessary to protect organizational assets and operations
 
-Top Snipe Systems reserves the right to enforce this policy at its discretion to protect the integrity of its systems, intellectual property, contributors, and affiliated organizations.
+TopSnipe Systems reserves the right to enforce this policy at its discretion to protect the integrity of its systems, intellectual property, contributors, and affiliated organizations.
 
 ## Our Commitment
 
-Top Snipe Systems exists to develop technology, systems, and intellectual property that create long-term value across the Top Snipe ecosystem.
+TopSnipe Systems exists to develop technology, systems, and intellectual property that create long-term value across the TopSnipe ecosystem.
 
 We are committed to building secure, reliable, and well-governed platforms while fostering an environment grounded in professionalism, accountability, respect, and continuous improvement.
 
