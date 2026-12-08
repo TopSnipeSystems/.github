@@ -1,8 +1,8 @@
-# Top Snipe Systems
+# TopSnipe Systems
 
-**Technology & Intellectual Property Division of Top Snipe Holdings**
+**Technology & Intellectual Property Division of TopSnipe Holdings**
 
-Top Snipe Systems develops proprietary software, business intelligence tools, operational platforms, and automation systems that support the long-term growth of the Top Snipe ecosystem.
+TopSnipe Systems develops proprietary software, business intelligence tools, operational platforms, and automation systems that support the long-term growth of the TopSnipe ecosystem.
 
 Our mission is to create technology that improves decision-making, increases operational efficiency, and builds durable intellectual property across our businesses and future ventures.
 
@@ -10,7 +10,7 @@ Our mission is to create technology that improves decision-making, increases ope
 
 ## What We Build
 
-Top Snipe Systems serves as the software and innovation division of Top Snipe Holdings.
+TopSnipe Systems serves as the software and innovation division of TopSnipe Holdings.
 
 Our current development efforts focus on two strategic initiatives:
 
@@ -28,7 +28,7 @@ A proprietary platform designed to support future fiduciary and financial planni
 
 ### TSMG ERP
 
-An internal enterprise platform for Top Snipe Media Group (TSMG).
+An internal enterprise platform for TopSnipe Media Group (TSMG).
 
 The system is intended to support:
 
@@ -53,7 +53,7 @@ Technology should not simply collect data. Technology should improve decisions, 
 
 ## Platform Architecture
 
-Top Snipe Systems follows a modular architecture designed to support multiple businesses and future ventures.
+TopSnipe Systems follows a modular architecture designed to support multiple businesses and future ventures.
 
 ### Kernel — Core Services
 
@@ -147,21 +147,21 @@ Repositories may include:
 - Product roadmaps
 - Operational procedures
 
-Shared standards are maintained across the Top Snipe ecosystem.
+Shared standards are maintained across the TopSnipe ecosystem.
 
 ---
 
 ## Mission
 
-Top Snipe Systems exists to build technology, automation, and intellectual property that create long-term strategic value.
+TopSnipe Systems exists to build technology, automation, and intellectual property that create long-term strategic value.
 
-By combining data, analytics, automation, and operational intelligence, we develop systems that strengthen execution, support growth, and enable better decision-making throughout the Top Snipe ecosystem.
+By combining data, analytics, automation, and operational intelligence, we develop systems that strengthen execution, support growth, and enable better decision-making throughout the TopSnipe ecosystem.
 
 ---
 
 ## Organization
 
-This organization hosts the public and private repositories that support Top Snipe Systems and affiliated Top Snipe initiatives.
+This organization hosts the public and private repositories that support TopSnipe Systems and affiliated TopSnipe initiatives.
 
 Active focus areas include:
 
@@ -174,19 +174,19 @@ Active focus areas include:
 
 **Contact**
 
-- Partnership inquiries: **partners@topsnipehq.com**
-- Technology inquiries: **systems@topsnipehq.com**
-- Security concerns: **security@topsnipehq.com**
+- Partnership inquiries: **partners@topsnipe.com**
+- Technology inquiries: **systems@topsnipe.com**
+- Security concerns: **security@topsnipe.com**
 
 ---
 
 ## Connect
 
-- **Website:** [topsnipehq.com](https://topsnipehq.com)
+- **Website:** [topsnipe.com](https://topsnipe.com)
 - **X:** [@topsnipehq](https://x.com/topsnipehq)
 - **YouTube:** [@topsnipehq](https://youtube.com/@topsnipehq)
 - **Instagram:** [@topsnipehq](https://instagram.com/topsnipehq)
 - **Facebook:** [TopSnipeHQ](https://facebook.com/topsnipehq)
 - **TikTok:** [@topsnipehq](https://tiktok.com/@topsnipehq)
 - **Discord:** [TopSnipeHQ](https://discord.gg/QJvhPtS3c)
-- **Top Snipe Media Group:** [@topsnipemediagroup](https://youtube.com/@topsnipemediagroup)
+- **TopSnipe Media Group:** [@topsnipemediagroup](https://youtube.com/@topsnipemediagroup)
