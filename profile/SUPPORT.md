@@ -1,8 +1,8 @@
 # Support & Contact
 
-Thank you for your interest in Top Snipe Systems and the broader Top Snipe ecosystem.
+Thank you for your interest in TopSnipe Systems and the broader TopSnipe ecosystem.
 
-Top Snipe Systems serves as the technology and intellectual property division of Top Snipe Holdings, supporting software development, business intelligence, automation, media operations, and future financial planning initiatives.
+TopSnipe Systems serves as the technology and intellectual property division of TopSnipe Holdings, supporting software development, business intelligence, automation, media operations, and future financial planning initiatives.
 
 This document provides primary contact channels for inquiries, support, collaboration, and responsible disclosure.
 
@@ -10,9 +10,9 @@ This document provides primary contact channels for inquiries, support, collabor
 
 ## General Inquiries
 
-For general questions regarding Top Snipe Holdings, Top Snipe Systems, Top Snipe Media Group, or other affiliated initiatives:
+For general questions regarding TopSnipe Holdings, TopSnipe Systems, TopSnipe Media Group, or other affiliated initiatives:
 
-**info@topsnipehq.com**
+**info@topsnipe.com**
 
 ---
 
@@ -27,7 +27,7 @@ We welcome discussions regarding:
 - Business development opportunities
 - Future pilot programs
 
-**partners@topsnipehq.com**
+**partners@topsnipe.com**
 
 ---
 
@@ -35,11 +35,11 @@ We welcome discussions regarding:
 
 For questions related to systems, applications, automation, repositories, or technology initiatives:
 
-**support@topsnipehq.com**
+**support@topsnipe.com**
 
 For architecture, software development, platform design, or technology strategy:
 
-**systems@topsnipehq.com**
+**systems@topsnipe.com**
 
 ---
 
@@ -47,14 +47,14 @@ For architecture, software development, platform design, or technology strategy:
 
 For inquiries regarding:
 
-- Top Snipe Media Group
+- TopSnipe Media Group
 - Hole Snipe Media
 - Interview opportunities
 - Podcast appearances
 - Content partnerships
 - Sponsorship discussions
 
-**media@topsnipehq.com**
+**media@topsnipe.com**
 
 ---
 
@@ -72,7 +72,7 @@ If you believe you have identified a security vulnerability:
 
 Contact:
 
-**security@topsnipehq.com**
+**security@topsnipe.com**
 
 Please review `SECURITY.md` for additional details.
 
@@ -82,7 +82,7 @@ Please review `SECURITY.md` for additional details.
 
 For concerns related to behavior, collaboration, or violations of organizational policies:
 
-**conduct@topsnipehq.com**
+**conduct@topsnipe.com**
 
 Please review `CODE_OF_CONDUCT.md` for additional details.
 
@@ -92,9 +92,9 @@ Please review `CODE_OF_CONDUCT.md` for additional details.
 
 For matters related to privacy requests, data handling inquiries, compliance questions, or legal correspondence:
 
-- **Privacy:** privacy@topsnipehq.com  
-- **Compliance:** compliance@topsnipehq.com  
-- **Legal:** legal@topsnipehq.com  
+- **Privacy:** privacy@topsnipe.com  
+- **Compliance:** compliance@topsnipe.com  
+- **Legal:** legal@topsnipe.com  
 
 ---
 
@@ -102,7 +102,7 @@ For matters related to privacy requests, data handling inquiries, compliance que
 
 For future billing, invoicing, vendor management, or administrative inquiries:
 
-**billing@topsnipehq.com**
+**billing@topsnipe.com**
 
 ---
 
@@ -110,7 +110,7 @@ For future billing, invoicing, vendor management, or administrative inquiries:
 
 For employment inquiries, contractor opportunities, or future openings:
 
-**careers@topsnipehq.com**
+**careers@topsnipe.com**
 
 ---
 
@@ -133,7 +133,7 @@ Repository-specific documentation should always be considered the authoritative 
 
 ## Mission
 
-Top Snipe Systems develops technology, automation, and intellectual property that support long-term value creation across the Top Snipe ecosystem.
+TopSnipe Systems develops technology, automation, and intellectual property that support long-term value creation across the TopSnipe ecosystem.
 
 Our goal is to transform information into intelligence and intelligence into action through secure, well-governed, and practical technology solutions.
 
@@ -141,16 +141,16 @@ Our goal is to transform information into intelligence and intelligence into act
 
 ## Direct Contacts
 
-- **Top Snipe HQ:** topsnipe@topsnipehq.com  
-- **General information:** info@topsnipehq.com  
-- **Technology & systems:** systems@topsnipehq.com  
-- **Support services:** support@topsnipehq.com  
-- **Partnerships:** partners@topsnipehq.com  
-- **Media & content:** media@topsnipehq.com  
-- **Security:** security@topsnipehq.com  
-- **Conduct & governance:** conduct@topsnipehq.com  
-- **Privacy:** privacy@topsnipehq.com  
-- **Compliance:** compliance@topsnipehq.com  
-- **Legal:** legal@topsnipehq.com  
-- **Billing:** billing@topsnipehq.com  
-- **Careers:** careers@topsnipehq.com
+- **TopSnipe:** topsnipe@topsnipe.com  
+- **General information:** info@topsnipe.com  
+- **Technology & systems:** systems@topsnipe.com  
+- **Support services:** support@topsnipe.com  
+- **Partnerships:** partners@topsnipe.com  
+- **Media & content:** media@topsnipe.com  
+- **Security:** security@topsnipe.com  
+- **Conduct & governance:** conduct@topsnipe.com  
+- **Privacy:** privacy@topsnipe.com
+- **Compliance:** compliance@topsnipe.com  
+- **Legal:** legal@topsnipe.com  
+- **Billing:** billing@topsnipe.com  
+- **Careers:** careers@topsnipe.com
