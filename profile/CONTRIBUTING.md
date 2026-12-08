@@ -1,13 +1,13 @@
-# Contributing to Top Snipe Systems
+# Contributing to TopSnipe Systems
 
-Thank you for your interest in Top Snipe Systems.
+Thank you for your interest in TopSnipe Systems.
 
-Top Snipe Systems serves as the technology and intellectual property division of the Top Snipe organization. Our primary focus is the development of proprietary software, operational systems, automation tools, and intelligence platforms that support:
+TopSnipe Systems serves as the technology and intellectual property division of the TopSnipe organization. Our primary focus is the development of proprietary software, operational systems, automation tools, and intelligence platforms that support:
 
 - Financial planning and fiduciary services
 - Business operations and analytics
-- Top Snipe Media Group (TSMG)
-- Future strategic ventures owned by Top Snipe Holdings
+- TopSnipe Media Group (TSMG)
+- Future strategic ventures owned by TopSnipe Holdings
 
 At this time, contributions to TopSnipe Systems repositories are **not open to the public**.
 
@@ -21,7 +21,7 @@ TopSnipe Systems is currently focused on:
 Development of proprietary software, workflows, analytics, and operational tools intended to support future fiduciary and financial planning operations.
 
 ### TSMG ERP
-Development of internal systems and management tools for Top Snipe Media Group, including:
+Development of internal systems and management tools for TopSnipe Media Group, including:
 
 - Content management
 - Sponsorship tracking
@@ -50,17 +50,17 @@ If you believe you have discovered a security vulnerability:
 
 Please report security concerns directly to:
 
-**security@topsnipehq.com**
+**security@topsnipe.com**
 
 We review all legitimate reports and follow responsible disclosure practices. Additional guidance is available in `SECURITY.md`.
 
 ## Partnership & Collaboration
 
-Top Snipe Systems periodically collaborates with approved consultants, contractors, technology partners, and subject matter experts.
+TopSnipe Systems periodically collaborates with approved consultants, contractors, technology partners, and subject matter experts.
 
 Organizations interested in discussing collaboration opportunities may contact:
 
-**partners@topsnipehq.com**
+**partners@topsnipe.com**
 
 ## Internal Contributors
 
@@ -76,16 +76,16 @@ All code is subject to review before acceptance into production repositories.
 
 ## Intellectual Property
 
-All source code, documentation, specifications, designs, workflows, trademarks, branding assets, and related intellectual property are owned by Top Snipe Holdings and its affiliated operating entities.
+All source code, documentation, specifications, designs, workflows, trademarks, branding assets, and related intellectual property are owned by TopSnipe Holdings and its affiliated operating entities.
 
 No rights are granted for reuse, redistribution, derivative works, or commercial use without written authorization.
 
 ## Contact
 
-- **General inquiries:** info@topsnipehq.com  
-- **Partnerships & collaboration:** partners@topsnipehq.com  
-- **Security disclosures:** security@topsnipehq.com  
-- **Code of Conduct concerns:** conduct@topsnipehq.com  
-- **Systems & technology:** systems@topsnipehq.com  
-- **Media & content operations:** media@topsnipehq.com  
-- **Careers:** careers@topsnipehq.com
+- **General inquiries:** info@topsnipe.com  
+- **Partnerships & collaboration:** partners@topsnipe.com  
+- **Security disclosures:** security@topsnipe.com  
+- **Code of Conduct concerns:** conduct@topsnipe.com  
+- **Systems & technology:** systems@topsnipe.com  
+- **Media & content operations:** media@topsnipe.com  
+- **Careers:** careers@topsnipe.com
