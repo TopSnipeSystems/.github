@@ -1,12 +1,12 @@
 # Security Policy
 
-Top Snipe Systems is committed to protecting the security, confidentiality, integrity, and availability of the systems, data, and intellectual property entrusted to our organization.
+TopSnipe Systems is committed to protecting the security, confidentiality, integrity, and availability of the systems, data, and intellectual property entrusted to our organization.
 
 Our software supports business operations, financial planning initiatives, media operations, analytics, automation, and future platform development. As a result, we maintain security-focused development practices and responsible disclosure procedures.
 
 ## Reporting a Vulnerability
 
-If you believe you have identified a security vulnerability in any Top Snipe Systems repository, service, application, or supporting infrastructure:
+If you believe you have identified a security vulnerability in any TopSnipe Systems repository, service, application, or supporting infrastructure:
 
 ### Do Not
 
@@ -19,7 +19,7 @@ If you believe you have identified a security vulnerability in any Top Snipe Sys
 
 Contact our security team directly:
 
-**security@topsnipehq.com**
+**security@topsnipe.com**
 
 Please provide:
 
@@ -33,7 +33,7 @@ We will acknowledge receipt and begin investigation as quickly as practical.
 
 ## Responsible Disclosure
 
-Top Snipe Systems follows responsible disclosure practices based on industry-standard security principles.
+TopSnipe Systems follows responsible disclosure practices based on industry-standard security principles.
 
 We will:
 
@@ -53,8 +53,8 @@ This policy applies to:
 - Financial Planning Intelligence Platform projects
 - TSMG ERP projects
 - Shared libraries and supporting infrastructure
-- Public-facing websites and applications operated by Top Snipe Systems
-- APIs, integrations, and services maintained by Top Snipe Systems
+- Public-facing websites and applications operated by TopSnipe Systems
+- APIs, integrations, and services maintained by TopSnipe Systems
 
 ### Research & Development Projects
 
@@ -74,11 +74,11 @@ The following are generally considered out of scope:
 - Spam submissions
 - Automated scanner output without demonstrable impact
 - Vulnerabilities requiring privileged access already granted by the organization
-- Findings in unsupported third-party systems not operated by Top Snipe Systems
+- Findings in unsupported third-party systems not operated by TopSnipe Systems
 
 ## Security Principles
 
-Top Snipe Systems incorporates security into system design, development, and operations.
+TopSnipe Systems incorporates security into system design, development, and operations.
 
 Key principles include:
 
@@ -94,10 +94,10 @@ Security is considered a foundational requirement, not an optional feature.
 
 ## Contact
 
-- **Security reports:** security@topsnipehq.com  
-- **General inquiries:** info@topsnipehq.com  
-- **Technology & platform questions:** systems@topsnipehq.com  
-- **Partnerships:** partners@topsnipehq.com  
-- **Code of Conduct concerns:** conduct@topsnipehq.com  
+- **Security reports:** security@topsnipe.com  
+- **General inquiries:** info@topsnipe.com  
+- **Technology & platform questions:** systems@topsnipe.com  
+- **Partnerships:** partners@topsnipe.com  
+- **Code of Conduct concerns:** conduct@topsnipe.com  
 
-For all potential vulnerabilities, please contact **security@topsnipehq.com** directly rather than opening a public issue or discussion.
+For all potential vulnerabilities, please contact **security@topsnipe.com** directly rather than opening a public issue or discussion.
